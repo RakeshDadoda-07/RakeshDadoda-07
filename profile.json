@@ -1,0 +1,36 @@
+{
+  "username": "RakeshDadoda-07",
+  "name": "Rakesh Dadoda",
+  "accent": "#d7ff3c",
+  "roles": [
+    "Data Science Student",
+    "Data Analyst",
+    "Python Developer",
+    "AI/ML Enthusiast"
+  ],
+  "chips": [
+    "B.Sc. Data Science",
+    "Building Data Science Projects"
+  ],
+  "headlines": [
+    "Turning data into meaningful insights.",
+    "Building practical machine learning projects.",
+    "Exploring analytics, AI and intelligent applications."
+  ],
+  "about": "I am a Data Science student interested in data analytics, predictive modelling and machine learning. I enjoy building practical projects and developing end-to-end applications using Python and modern data science technologies.",
+  "now": "Building and improving my Data Science portfolio.",
+  "links": [],
+  "work_subtitle": "Data Science, Analytics and Machine Learning",
+  "projects": [],
+  "tools": [
+    "py",
+    "pandas",
+    "numpy",
+    "sklearn",
+    "streamlit",
+    "fastapi",
+    "react",
+    "git",
+    "github"
+  ]
+}
