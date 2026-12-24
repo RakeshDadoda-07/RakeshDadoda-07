@@ -17,3 +17,58 @@
 <p align="center">
   <img src="profile/fish.svg" width="100%" alt="Fish tank: a fish swims through the empty days of RakeshDadoda-07's contribution graph and eats the food in them, while every day with contributions stays. Updated daily.">
 </p>
+---
+
+<h2 align="center">🚀 Featured Data Science Projects</h2>
+
+<p align="center">
+  Building practical solutions using Data Science, Machine Learning, AI and Analytics.
+</p>
+
+| # | Project | Technology |
+|---|---|---|
+| 01 | Customer Churn Prediction | Python, ML, React, FastAPI |
+| 02 | Credit Card Fraud Detection | Python, Scikit-learn |
+| 03 | HR Analytics – Employee Attrition | Python, Pandas, ML |
+| 04 | AI Resume Screening System | Python, NLP, AI |
+| 05 | AI Sales Forecasting BI Dashboard | Python, Power BI |
+| 06 | AI Customer Support Analytics | Python, NLP |
+| 07 | AI E-commerce Recommendation System | Python, ML |
+| 08 | Stock Market Prediction | Python, ML |
+| 09 | E-commerce Delivery Prediction | Python, ML |
+| 10 | AI Multi-Object Tracking | Python, Computer Vision |
+
+---
+
+<h2 align="center">📊 GitHub Statistics</h2>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=RakeshDadoda-07&show_icons=true&theme=radical&hide_border=true" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=RakeshDadoda-07&theme=radical&hide_border=true" width="48%" />
+</p>
+
+---
+
+<h2 align="center">💻 Technologies & Tools</h2>
+
+<p align="center">
+  Python • SQL • Pandas • NumPy • Scikit-learn
+  <br/>
+  Machine Learning • Deep Learning • NLP
+  <br/>
+  Streamlit • FastAPI • React • Git • GitHub
+</p>
+
+---
+
+<h2 align="center">🤝 Connect With Me</h2>
+
+<p align="center">
+  <a href="https://github.com/RakeshDadoda-07">
+    <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github"/>
+  </a>
+</p>
+
+<p align="center">
+  ⭐ Thanks for visiting my GitHub profile!
+</p>
